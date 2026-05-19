@@ -43,6 +43,13 @@
             border-width: 1px;
             border-color: #50c5ff;
         }
+        .along {
+            display: flex;
+        }
+        .along * {
+            align-self: center;
+            margin: 3%;
+        }
         #main {
             text-align: center;
         }
@@ -56,7 +63,6 @@
         #intro {
             font-size: x-large;
             text-align: left;
-            padding-left: 3%;
         }
     </style>
 </head>
@@ -69,11 +75,14 @@
         <div class="bar">testing testing 123...</div>
         <div class="content" id="main">
             <img src="images/welcome.png" alt="welcome!!!"><br>
-            <P id="intro">hi! hello! welcome to my website! you can call me ollie or whatever.<br>
-                i don't know why i called this my den as if it wasn't in the clouds... oh well.<br>
-                this is my little refuge for when i want to make something. it will probably be<br>
-                under construction until i either forget my password, about this whole thing<br>
-                or am satisfied (which will never happen...)</P>
+            <div class="along">
+                <P id="intro">hi! hello! welcome to my website! you can call me ollie or whatever.
+                    i don't know why i called this my den as if it wasn't in the clouds... oh well.
+                    this is my little refuge for when i want to make something. it will probably be
+                    under construction until i either forget my password, about this whole thing
+                    or am satisfied (which will never happen...)</P>
+                <img src="images/hi_icon.png">
+            </div>
         </div>
     </div>
 </body>
