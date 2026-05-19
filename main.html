@@ -6,6 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ollie's den</title>
     <style>
+        @font-face {
+            font-family: Digital-Disco;
+            src: url(fonts/DigitalDisco.ttf);
+        }
+        @font-face {
+            font-family: Digital-Disco-L;
+            src: url(fonts/DigitalDisco-Thin.ttf);
+        }
         body {
             font-family: Verdana, Geneva, Tahoma, sans-serif;
         }
@@ -26,14 +34,29 @@
             margin: 5%;
             border-style: dashed;
             border-width: 1px;
-            border-color: rgb(189, 215, 255);
+            border-color: #50c5ff;
         }
         .content {
             max-width: 100%;
             min-width: 100%;
             border-style: dashed;
             border-width: 1px;
-            border-color: rgb(189, 215, 255);
+            border-color: #50c5ff;
+        }
+        #main {
+            text-align: center;
+        }
+        #main-title {
+            font-family: Digital-Disco;
+            font-size: 500%;
+            color: #ffffff;
+            -webkit-text-stroke-color: #009FFF;
+            -webkit-text-stroke-width: 10px;
+        }
+        #intro {
+            font-size: x-large;
+            text-align: left;
+            padding-left: 3%;
         }
     </style>
 </head>
@@ -44,7 +67,14 @@
     <div class="container">
         <header><img src="header.gif"></header>
         <div class="bar">testing testing 123...</div>
-        <div class="content"> owah content</div>
+        <div class="content" id="main">
+            <img src="images/welcome.png" alt="welcome!!!"><br>
+            <P id="intro">hi! hello! welcome to my website! you can call me ollie or whatever.<br>
+                i don't know why i called this my den as if it wasn't in the clouds... oh well.<br>
+                this is my little refuge for when i want to make something. it will probably be<br>
+                under construction until i either forget my password, about this whole thing<br>
+                or am satisfied (which will never happen...)</P>
+        </div>
     </div>
 </body>
 </html>
