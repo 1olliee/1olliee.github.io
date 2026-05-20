@@ -18,7 +18,7 @@ body {
     font-family: ari-w9500, Verdana, Geneva, Tahoma, sans-serif;
     line-height: 240%;
 }
-body, html {
+.guestbookpage {
     margin: 0;
     padding: 0;
     height: 100%;
