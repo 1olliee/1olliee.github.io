@@ -5,96 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ollie's den</title>
-    <style>
-        @font-face {
-            font-family: Digital-Disco;
-            src: url(fonts/DigitalDisco.ttf);
-        }
-        @font-face {
-            font-family: Digital-Disco-L;
-            src: url(fonts/DigitalDisco-Thin.ttf);
-        }
-        @font-face {
-            font-family: Verdana;
-            src: url(fonts/verdana.ttf);
-        }
-        @font-face {
-            font-family: ari-w9500;
-            src: url(fonts/ari-w9500.ttf);
-        }
-        body {
-            font-family: ari-w9500, Verdana, Geneva, Tahoma, sans-serif;
-            line-height: 240%;
-        }
-        .title {
-            font-size: xxx-large;
-            text-align: center;
-        }
-        .container {
-            margin: auto;
-            display:flex;
-            flex-direction: column;
-            width:calc(100% - 30%);
-            position: relative;
-            align-items: center;
-        }
-        .bar {
-            min-width: 80%;
-            display: flex;
-            justify-content: center;
-        }
-        .bar * {
-            margin: 1%;
-            padding-left: 1%;
-            padding-right: 1%;
-            border-style: dashed;
-            border-width: 1px;
-            border-color: #50c5ff;
-        }
-        .bar a {
-            text-decoration: wavy;
-            color: #009dff;
-        }
-        .bar a:hover {
-            text-shadow: 2px 2px 5px #009dff;
-        }
-        .content {
-            max-width: 100%;
-            min-width: 100%;
-        }
-        .along {
-            display: flex;
-        }
-        .along * {
-            align-self: center;
-            margin: 2%;
-        }
-        .outlined {
-            padding: 0.5%;
-            border-style: dashed;
-            border-width: 1px;
-            border-color: #50c5ff;
-        }
-        #main {
-            text-align: center;
-        }
-        #main-title {
-            font-family: Digital-Disco;
-            font-size: 500%;
-            color: #ffffff;
-            -webkit-text-stroke-color: #009FFF;
-            -webkit-text-stroke-width: 10px;
-        }
-        #intro {
-            font-size: x-large;
-            text-align: left;
-        }
-        #introcontainer {
-            border-style: dashed;
-            border-width: 1px;
-            border-color: #50c5ff;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -102,9 +13,9 @@
     
     <div class="container">
 
-        <header><img src="header.gif"></header>
+        <img src="header.gif">
 
-        <div class="bar"><a href="index.html">warnings</a></div>
+        <div class="bar"><a href="guestbook.html">guestbook</a></div>
 
         <div class="content" id="main">
 
