@@ -4,21 +4,10 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="pagetitle">ollie's den - homepage</title>
+    <title id="pagetitle">ollie's⠀den⠀-⠀homepage⠀|⠀</title>
     <link rel="stylesheet" href="style.css">
 
-    <script>
-        let title = document.getElementById("pagetitle");
-        let ollie_den = true;
-        let text = "ollie's⠀den⠀-⠀homepage⠀|⠀" //these are Braille blanks (U+2800), not spaces.
-        
-        var intervalTitle = setInterval(function() {
-
-            text = text.substring(1, text.length) + text[0];
-            title.textContent = text;
-
-        }, 250);
-    </script>
+    <script src="scripts/scrolling-title.js"></script>
 </head>
 <body>
     <div class="container">
