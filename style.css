@@ -65,13 +65,14 @@ img {
 .along {
     display: flex;
     /* align-items: stretch; */
-    /* flex-wrap: wrap; */
-    gap: 10px;
+    flex-wrap: wrap;
+    column-gap: 10px;
 }
 .along * {
     /* align-self: center; */
     flex: 1;
-    min-width: min-content;
+    min-width: 250px;
+    
 }
 .outlined {
     border-style: dashed;
@@ -100,17 +101,6 @@ img {
     align-items: center;
     height: fit-content;
     line-height: 240%;
-}
-.face {
-    width: auto;
-    height: auto;
-    max-width: 100%;
-}
-.along .face {
-    flex: 0 0 auto;
-}
-.along .paragraph {
-    max-width: max-content;
 }
 #guestbook {
     width: 100%;
