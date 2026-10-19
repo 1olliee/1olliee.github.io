@@ -8,15 +8,20 @@
         <title id="pagetitle">ollie's⠀den⠀-⠀guestbook⠀|⠀</title>
 
         <script src="scripts/scrolling-title.js"></script>
+        <script src="scripts/include.js"></script>
     </head>
 
     <body class="guestbookpage">
         <div class="container">
             <img src="images/guestbook.png">
 
-            <div class="bar"><a href="main.html">back</a></div>
+            <div w3-include-html="navbar.html" class="navbardiv"></div>
             <iframe src="https://ollie.atabook.org" id="guestbook"></iframe>
         </div>
+
+        <script>
+            includeHTML();
+        </script>
 
     </body>
 

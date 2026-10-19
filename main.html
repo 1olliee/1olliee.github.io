@@ -8,6 +8,9 @@
     <link rel="stylesheet" href="style.css">
 
     <script src="scripts/scrolling-title.js"></script>
+    <script src="scripts/blinky.js"></script>
+    <script src="scripts/imood.js"></script>
+    <script src="scripts/include.js"></script>
 </head>
 <body>
     <div class="container">
@@ -16,16 +19,38 @@
 
         <img src="images/welcome.png" alt="welcome!!!"><br>
 
-        <div class="bar"><a href="guestbook.html">guestbook</a></div>
+        <div w3-include-html="navbar.html" class="navbardiv"></div>
 
         <div class="content" id="main">
 
-            <div class="along" id="introcontainer">
-                <p id="intro" class="paragraph">hellooo!! welcome to my website! i'm ollie.. or werido.. depending on where you look. i'm also oli in some places actually. anyways,, this place is where i put basically whatever i'm thinking out for the world to see. i made it to turn into sort of a blog thing but who knows.. i make games too so if i can they might appear on here too if that's allowed over here idk, ig it depends on the file size.</p>
-
+            <div class="paragraphcontainer">
+                    <p id="intro" class="paragraph">hellooo!! welcome to my website! i'm ollie.. or werido.. depending on where you look. i'm also oli in some places actually. anyways,, this place is where i put basically whatever i'm thinking out for the world to see. i made it to turn into sort of a blog thing but who knows.. i make games too so if i can they might appear on here too if that's allowed over here idk, ig it depends on the file size.</p>
             </div>
+
+            <div class="along">
+                <div class="paragraphcontainer" id="blinkybox">
+                    <p class="minititle" id="topblinkytitle">random blinky!</p>
+                    <p class="minititle" style="font-size: small; color: black;">this is purely for javascript practice lol</p>
+                    <img src="" alt="a random blinky" id="randomblinky" class="blinky">
+                </div>
+
+                <div class="paragraphcontainer">
+                    <div class="along" style="gap: 0; margin: 0;">
+                        <p class="paragraph" id="mood"></p><img src="" alt="current imood face" id="moodface" class="face">
+                    </div>
+                    <p class="paragraph" id="status">imood has not responded or you have javascript disabled</p>
+                </div>
+            </div>
+
+            
         </div>
     </div>
 
+    <script>
+        includeHTML();
+        setblinky();
+        getImood();
+    </script>
+
 </body>
-</html>
+</html> 
