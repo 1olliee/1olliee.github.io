@@ -92,6 +92,11 @@ img {
     font-size: 21px;
     line-height: normal;
 }
+.moodtitle {
+    text-align: left;
+    font-size: medium;
+    line-height: normal;
+}
 .minititle {
     text-align: center;
     font-size: 21px;
