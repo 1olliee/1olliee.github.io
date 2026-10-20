@@ -14,6 +14,14 @@
 }
 body {
     font-family: okticon, Verdana, Geneva, Tahoma, sans-serif;
+    image-rendering:optimizeQuality ;
+}
+body a {
+    text-decoration: none;
+    color: #009dff;
+}
+body a:hover {
+    text-shadow: 2px 2px 5px #009dff;
 }
 img {
     max-width: 100%;
@@ -71,7 +79,7 @@ img {
 .along * {
     /* align-self: center; */
     flex: 1;
-    min-width: 250px;
+    min-width: 300px;
     
 }
 .outlined {
@@ -141,3 +149,16 @@ img {
 #blinkybox {
     align-content: space-around;
 }
+.unscaled {
+    width: auto;
+    height: auto;
+    min-width: 0;
+    max-width: none;
+    object-fit: contain;
+    vertical-align: middle;
+    margin: 0;
+}
+
+
+
+

@@ -7,11 +7,17 @@
     <title id="pagetitle">ollie's⠀den⠀-⠀homepage⠀|⠀</title>
     <link rel="stylesheet" href="style.css">
 
+    <script src="https://u.widget.st/ar.js"></script>
+
     <script src="scripts/scrolling-title.js"></script>
     <script src="scripts/blinky.js"></script>
     <script src="scripts/include.js"></script>
+    <script src="scripts/imood.js"></script>
+    <script src="scripts/lastfm.js"></script>
 </head>
 <body>
+    <ws-widget type="cursor" iid="21736" embed="script"></ws-widget>
+
     <div class="container">
 
         <img src="header.gif">
@@ -34,17 +40,26 @@
                 </div>
 
                 <div class="paragraphcontainer">
-                    <p class="paragraph" id="status">i flipping hate browsers why am i not allowed to get my imood stuff 😭😭 i spent like an hour getting it to look right and it doesn't work when i uploaded it to nekoweb #angered</p>
+                    <div class="along" style="margin: 0; flex-wrap: nowrap;"><p class="paragraph" id="mood" style="font-size: medium;">this shouldbe my imood and if it isn't then whoops <img src="" alt="imood face" class="unscaled" id="moodface"></p></div>
+                    <p class="paragraph" id="status">this should be my imood personal mood and if it isn't then whoops. try refreshing firsdt and/or waiting a few minutes and if that doesnt fix it pretty please say something in the <a href="guestbook.html" class="na">guestbook.</a> please!!!!!!</p>
                 </div>
             </div>
 
-            
+            <div class="paragraphcontainer" id="lastplayed">
+                <p class="minititle" style="margin-top: 10px;">i last listened to:</p>
+                <div class="along" style="margin: 0;">
+                    <a href="" id="songlink"><img src="" alt="album art" id="songart" ></a>
+                    <p id="songdetails" class="paragraph" style="text-align: center;">this should be my last.fm last scrobbled song and if it isn't then whoops. try refreshing firsdt and/or waiting a few minutes and if that doesnt fix it pretty please say something in the <a href="guestbook.html" class="na">guestbook.</a> please!!!!!!</p>
+                </div>
+            </div>
         </div>
     </div>
 
     <script>
         includeHTML();
         setblinky();
+        getImood();
+        getLastFM();
     </script>
 
 </body>
