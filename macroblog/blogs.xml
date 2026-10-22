@@ -1,0 +1,70 @@
+<blog>
+    <entry>
+        <id>1</id>
+        <title>this is a test!!!</title>
+        <date>21st October 2026</date>
+
+
+        <chapter>
+            <subtitle>the blog</subtitle>
+            <content>
+                hello! this is a test. idk what to write here i'm not very good at it but i made a
+                blog. i might make it into an rss feed later on but rn it's just like my own sorta
+                thing that i'm just making up on the fly. it's still an xml file though. i just
+                split it into entries and then each one has an id so that you can open it in a
+                reader tab like you probably are now idk. i might make it so that you can see like a
+                summary on the front page of the newest blog or something.
+            </content>
+        </chapter>
+
+
+        <chapter>
+            <subtitle>The Bird Segment</subtitle>
+            <content>
+                this is The Bird Segment, where i Talk About Birds. it's not like reoccuring tho
+                it's just that i wanted to talk about birds today. i used my dad's smart telescope
+                thingy and zoomed into one of my mums bird feeders and recorded it for like two and
+                a half hours and then put the 30GB video file (😭😭😭😭😭😭) onto my pc then cut out
+                all of the empty space in davinci resolve. there was a lot (it ended up being 10
+                minutes 😭). there was a few different types of bird like a Coal Tit and Blue Tit
+                and Goldfinch (i think) according to my mum. there was also a massive big large fat
+                crow that decided it was going to tip half of the seeds out of the feeder so i had
+                to go out in the rain and fill it back up for the lovely little cute birds!! i'm
+                sorry i love crows that one was just a 🚨🚨MASSIVE BIG LARGE FATTY🚨🚨.
+            </content>
+        </chapter>
+
+
+        <chapter>
+            <subtitle>averageharry_ qsmp stream</subtitle>
+            <content>
+                i have nothing really to say about this stream other than it's funny and i like
+                ewroon even tho idk who he is. also as i wrote this title he was in the gay club
+                talking with vanillamace and schlatt about poppers and his loose
+                bussy?????????????????? kinda unrelated also but i keep getting mysterious
+                chatterino pings where literally nothing happens, nobody goes live or anything. it
+                just keeps pinging me for no reason and it's weird. Segment Done
+            </content>
+        </chapter>
+
+
+        <chapter>
+            <subtitle>the website</subtitle>
+            <content>
+                i keep freaking seeing people's websites and they're always so cool and i'm jealous.
+                also i want to add an about me section somewhere idk maybe on the homepage but i
+                suck at writing about myself other than what things i really like (the brighton
+                group and underscores) but idl if i'd be able to fill a page with that without going
+                on a tangent about one or the other or both. idk if this is even long enough to be
+                considered a blog because i'm writing the paragraph on all one line because i can't
+                be bothered to add line breaks because there's no reason in my mind. if the text
+                size on the blog page is too big then you know why and just like don't mention it
+                trust me i'll live please like what is a font size. bye i guess bro idk how to end a
+                blog
+            </content>
+        </chapter>
+
+        <summary>rumor has it i made a blog. talk of averageharry and the qsmp and this website and
+            birds may be had... maybe you should click that title and find out...</summary>
+    </entry>
+</blog>

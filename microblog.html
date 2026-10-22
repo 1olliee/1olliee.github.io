@@ -1,34 +1,46 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title id="pagetitle">ollie's⠀den⠀- microblog |⠀</title>
-        <link rel="stylesheet" href="style.css">
 
-        <script src="https://u.widget.st/ar.js"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pagetitle">ollie's⠀den⠀- microblog |⠀</title>
+    <link rel="stylesheet" href="style.css">
 
-        <script src="scripts/scrolling-title.js"></script>
-        <script src="scripts/include.js"></script>
-        <script src="scripts/microblog.js"></script>
-    </head>
-    <body>
-        <div class="container">
-            <img src="images/microblog.png" alt="microblog">
-            <br>
-            <div w3-include-html="navbar.html" class="navbardiv"><p style="color: red;">it looks like you have javascript disabled! most of this site don't work without it, including the navbar.</p></div>
+    <script src="https://u.widget.st/ar.js"></script>
 
-            <div class="content">
-                <div class="paragraphcontainer">
-                    <p class="paragraph">this page is basically just a compilation of all of my old imoods on one page, in reverse chronological order going left to right. i thought microblog sounded more fun than something like imood archive but i'll probably make a page for actual blogs soon! ^-^ also if anyone could help me fix the unknown character things in place of punctuation whenever i set a mood from my phone by popping a lil message in my <a href="guestbook.html" class="na" style="margin: 0;">guestbook</a> that'd be lovely!!</p>
-                </div>
-                <div class="along" id="microblog"></div>
-            </div>
+    <script src="scripts/scrolling-title.js"></script>
+    <script src="scripts/include.js"></script>
+    <script src="scripts/microblog.js"></script>
+</head>
+
+<body>
+    <ws-widget type="cursor" iid="21736" embed="script"></ws-widget>
+    <div class="container">
+        <img src="images/microblog.png" alt="microblog">
+        <br>
+        <div w3-include-html="navbar.html" class="navbardiv">
+            <p style="color: red;">it looks like you have javascript disabled! most of this site don't work without it,
+                including the navbar.</p>
         </div>
-        <script>
-            includeHTML();
-            getMicros();
-        </script>
-    </body>
+
+        <div class="content">
+            <div class="paragraphcontainer">
+                <p class="paragraph">this page is basically just a compilation of all of my old imoods on one page, in
+                    reverse chronological order going left to right. i thought microblog sounded more fun than something
+                    like imood archive but i'll probably make a page for actual blogs soon! ^-^ also if anyone could
+                    help me fix the unknown character things in place of punctuation whenever i set a mood from my phone
+                    by popping a lil message in my <a href="guestbook.html" class="na" style="margin: 0;">guestbook</a>
+                    that'd be lovely!!</p>
+            </div>
+            <div class="along" id="microblog"></div>
+        </div>
+    </div>
+    <script>
+        includeHTML();
+        getMicros();
+    </script>
+</body>
+
 </html>

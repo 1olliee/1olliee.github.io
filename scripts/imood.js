@@ -22,7 +22,7 @@ async function getImood() {
   let moodFace = document.getElementById("moodface");
   let status = document.getElementById("status");
 
-  let seeMore = document.createElement("a")
+  let seeMore = document.createElement("a");
   seeMore.textContent = "see more in my microblog";
   seeMore.setAttribute("href", "microblog.html");
   seeMore.setAttribute("style", "text-align: left; font-size: small; margin: 0;");
