@@ -14,6 +14,7 @@
     <script src="scripts/include.js"></script>
     <script src="scripts/imood.js"></script>
     <script src="scripts/lastfm.js"></script>
+    <script src="scripts/macroblog.js"></script>
 </head>
 <body>
     <ws-widget type="cursor" iid="21736" embed="script"></ws-widget>
@@ -31,6 +32,8 @@
             <div class="paragraphcontainer">
                     <p id="intro" class="paragraph">hellooo!! welcome to my website! i'm ollie.. or werido.. depending on where you look. i'm also oli in some places actually. anyways,, this place is where i put basically whatever i'm thinking out for the world to see. i made it to turn into sort of a blog thing but who knows.. i make games too so if i can they might appear on here too if that's allowed over here idk, ig it depends on the file size.</p>
             </div>
+
+            <div id="macroblog"></div>
 
             <div class="along">
                 <div class="paragraphcontainer" id="blinkybox">
@@ -61,6 +64,7 @@
         setblinky();
         getImood();
         getLastFM();
+        getLatestMacroPreview();
     </script>
 
 </body>

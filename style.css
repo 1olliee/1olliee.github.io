@@ -64,10 +64,13 @@ img {
     border-width: 1px;
     border-color: #50c5ff;
     margin: 10px;
+    flex-wrap: wrap;
 }
 
 .bar * {
     width: max-content;
+    min-width: 90px;
+    text-align: center;
 }
 
 .bar a {
