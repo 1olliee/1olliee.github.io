@@ -5,15 +5,19 @@ on: [push]
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    name: deploy2nekoweb
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Deploy
+      - name: Stage site files
+        run: |
+          mkdir upload
+          rsync -a --exclude='/.git/' --exclude='/.github/' --exclude='/upload/' ./ upload/
+
+      - name: Deploy to Nekoweb
         uses: indiefellas/deploy2nekoweb@main
         with:
           nekoweb-api-key: ${{ secrets.NEKOWEB_API_KEY }}
           nekoweb-domain: 'ollie.nekoweb.org'
           nekoweb-username: 'ollie'
-          directory: '.'
+          directory: './upload'
