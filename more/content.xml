@@ -9,4 +9,9 @@
         <title>blog</title>
         <body>formerly the macroblog but the name was confusing. i won't post often because i don't have much of a life to write about lmao</body>
     </link>
+    <link>
+        <path>/socials.html</path>
+        <title>socials</title>
+        <body>here's where you can follow me. because you were gonna do that... right?</body>
+    </link>
 </root>

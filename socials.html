@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pagetitle">ollie's⠀den⠀- socials |⠀</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://u.widget.st/ar.js"></script>
+
+    <script src="scripts/scrolling-title.js"></script>
+    <script src="scripts/include.js"></script>
+    <script src="scripts/socials.js"></script>
+</head>
+
+<body>
+    <ws-widget type="cursor" iid="21736" embed="script"></ws-widget>
+    <div class="container">
+        <img src="images/socials.png" alt="microblog">
+        <br>
+        <div w3-include-html="navbar.html" class="navbardiv">
+            <p style="color: red;">it looks like you have javascript disabled! most of this site don't work without it,
+                including the navbar.</p>
+        </div>
+
+        <div class="content">
+            <div class="paragraphcontainer">
+                <p class="paragraph">go flipping follow me right now</p>
+            </div>
+            <div class="along" id="socials"></div>
+        </div>
+    </div>
+    <script>
+        includeHTML();
+        getSocials();
+    </script>
+</body>
+
+</html>
