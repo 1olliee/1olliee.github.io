@@ -12,7 +12,7 @@ jobs:
       - name: Stage site files
         run: |
           mkdir upload
-          rsync -a --exclude='/.git/' --exclude='/.github/' --exclude='/upload/' ./ upload/
+          rsync -a --exclude='/.git/' --exclude='/.github/' --exclude='/upload/' --exclude='/.vscode/' --exclude='/.gitignore' --exclude='/README.md' ./ upload/
 
       - name: Deploy to Nekoweb
         uses: indiefellas/deploy2nekoweb@main
