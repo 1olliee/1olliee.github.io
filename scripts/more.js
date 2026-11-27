@@ -1,4 +1,4 @@
-async function getMicros() {
+async function getMore() {
     const urlPersonal = new URL(`${location.href.substring(0, location.href.lastIndexOf("/"))}/more/content.xml`);
 
     const responsePersonal = await fetch(urlPersonal);
